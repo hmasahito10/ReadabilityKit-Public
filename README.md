@@ -3,8 +3,16 @@ AI-assisted manuscript revision toolkit
 
 ## Choose an edition
 
-- [Mathematical Edition r15.44](https://github.com/hmasahito10/ReadabilityKit-Public/releases/tag/math-r15.44) — For mathematical manuscripts. The toolkit is in English, with guides available in English and Japanese.
-- [General Research Edition r9.13](https://github.com/hmasahito10/ReadabilityKit-Public/releases/tag/general-r9.13) — For general research manuscripts. The toolkit and guides are available in English and Japanese.
+- [Mathematical Edition rXX.XX](https://github.com/hmasahito10/ReadabilityKit-Public/releases/tag/math-rXX.XX) — For mathematical manuscripts. The toolkit is in English, with guides available in English and Japanese.
+- [General Research Edition rXX.XX](https://github.com/hmasahito10/ReadabilityKit-Public/releases/tag/general-rXX.XX) — For general research manuscripts. The toolkit and guides are available in English and Japanese.
+
+## New features in both editions
+
+- **Simplified three-round workflow:** A streamlined alternative to the existing comprehensive readability improvement workflow.
+- **Workflow routing:** Guidance for selecting an appropriate workflow according to the user's objectives and revision needs.
+
+The existing comprehensive workflows remain available in both editions.# ReadabilityKit
+AI-assisted manuscript revision toolkit
 
 ## Research paper
 
